@@ -1,0 +1,23 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "a7207eb7cc278e8b5ec5bbc71b0acd18"
+name = "Simple Sales Up"
+application_url = "https://clearance-richard-panel-tagged.trycloudflare.com/embed"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-01"
+[[webhooks.subscriptions]]
+  topics = [ "app/uninstalled", "orders/create" ]
+  uri = "/webhooks"
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_themes,write_themes,read_orders,read_products,read_script_tags,write_script_tags"
+
+[auth]
+redirect_urls = [ "https://clearance-richard-panel-tagged.trycloudflare.com/api/auth" ]

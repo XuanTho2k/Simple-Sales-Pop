@@ -1,9 +1,13 @@
-@import "colors";
+@import 'colors';
 @import 'scrollbar';
-@import "components";
+@import 'components';
 
 body[data-lock-scrolling] {
   overflow: auto hidden;
+}
+
+#Box-flex-1 {
+  flex: 1;
 }
 
 .Avada-Frame {

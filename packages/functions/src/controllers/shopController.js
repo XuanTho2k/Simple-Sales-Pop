@@ -9,6 +9,7 @@ import {getShopById} from '@functions/repositories/shopRepository';
 export async function getUserShops(ctx) {
   try {
     const shopId = getCurrentShop(ctx);
+
     console.log('Get user shops', shopId);
     const [shop, shopInfo] = await Promise.all([getShopById(shopId), getShopInfoByShopId(shopId)]);
 
